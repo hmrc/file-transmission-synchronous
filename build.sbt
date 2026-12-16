@@ -3,7 +3,7 @@ import uk.gov.hmrc.{DefaultBuildSettings, SbtAutoBuildPlugin}
 ThisBuild / scalaVersion := "3.3.9"
 ThisBuild / majorVersion := 0
 
-val bootstrapVersion = "10.8.0"
+val bootstrapVersion = "10.10.0"
 
 lazy val scoverageSettings = {
   import scoverage.ScoverageKeys
@@ -20,9 +20,9 @@ lazy val scoverageSettings = {
 lazy val compileDeps = Seq(
   ws,
   "uk.gov.hmrc"                  %% "bootstrap-backend-play-30" % bootstrapVersion,
-  "org.typelevel"                %% "cats-core"                 % "2.10.0",
+  "org.typelevel"                %% "cats-core"                 % "2.13.0",
   "com.github.robtimus"           % "data-url"                  % "2.0.1",
-  "com.fasterxml.jackson.module" %% "jackson-module-scala"      % "2.17.0-rc1"
+  "com.fasterxml.jackson.module" %% "jackson-module-scala"      % "2.23.1"
 )
 
 def testDeps(scope: String): Seq[ModuleID] =
