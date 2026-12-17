@@ -8,7 +8,7 @@ val bootstrapVersion = "10.10.0"
 lazy val scoverageSettings = {
   import scoverage.ScoverageKeys
   Seq(
-    // Semicolon-separated list of regexs matching classes to exclude
+    // Semicolon-separated list of regex matching classes to exclude
     ScoverageKeys.coverageExcludedPackages := """uk\.gov\.hmrc\.traderservices\.wiring;uk\.gov\.hmrc\.BuildInfo;.*\.Routes;.*\.RoutesPrefix;.*Filters?;MicroserviceAuditConnector;Module;GraphiteStartUp;.*\.Reverse[^.]*""",
     ScoverageKeys.coverageMinimumStmtTotal := 80.00,
     ScoverageKeys.coverageFailOnMinimum := false,
@@ -29,7 +29,7 @@ def testDeps(scope: String): Seq[ModuleID] =
   Seq(
     "uk.gov.hmrc"            %% s"bootstrap-test-play-30"        % bootstrapVersion % scope,
     "com.vladsch.flexmark" % "flexmark-all" % "0.64.8" % scope,
-    "com.github.tomakehurst" % "wiremock"      % "3.0.1" % scope
+    "org.wiremock"           % "wiremock"      % "3.13.3" % scope
   )
 
 lazy val root = (project in file("."))
