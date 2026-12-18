@@ -142,11 +142,11 @@ Example 400 error response payload:
 
 ## Running the tests
 
-    sbt test it:test
+    sbt test it/test
 
 ## Running the tests with coverage
 
-    sbt clean coverageOn test it:test coverageReport
+    sbt clean coverageOn test it/test coverageReport
 
 ## Running the app locally
 
